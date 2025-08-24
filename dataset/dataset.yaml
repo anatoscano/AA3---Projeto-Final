@@ -1,0 +1,4 @@
+train: "C:/Users/anato/OneDrive - Ensino Lusófona/Universidade/6º semestre/Aprendizagem Automatizada III/Projeto Final/Modelo_Novo2/AAIII_damien/labels_images/train"
+val: "C:/Users/anato/OneDrive - Ensino Lusófona/Universidade/6º semestre/Aprendizagem Automatizada III/Projeto Final/Modelo_Novo2/AAIII_damien/labels_images/val"
+nc: 3 # Número de classes
+names: ["normais", "benigno", "maligno"]
